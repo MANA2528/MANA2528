@@ -13,7 +13,7 @@
 ## 👩‍💻 About Me
 
 - 📊 Data Analyst interested in Business Intelligence.
-- 🐍 Learning, building and teaching Python.
+- 🐍 building and teaching Python.
 -  👩‍🏫 Coding Educator passionate about simplifying programming.
 - 🎓 Pursuing M.Sc. in Computer Science.
 - 💡 Interested in practical projects and real-world problem solving.
