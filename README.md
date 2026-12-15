@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Manisha Sirpuram</h1>
 
-<h3 align="center">Coding Educator | Data Analyst | Python Developer</h3>
+<h3 align="center"> Data Analyst | Python Developer | Coding Educator</h3>
 
 <p align="center">
   I love teaching programming, solving problems with code,
