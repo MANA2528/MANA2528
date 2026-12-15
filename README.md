@@ -1,39 +1,62 @@
 
 <h1 align="center">Hi 👋, I'm Manisha Sirpuram</h1>
 
-<h3 align="center"> Data Analyst | Python Developer | Coding Educator</h3>
+<h3 align="center">Data Analyst | Python Developer | Coding Educator</h3>
 
 <p align="center">
-  I love teaching programming, solving problems with code,
-  and transforming data into meaningful insights.
+  Turning data into insights and programming concepts into practical learning experiences.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MANA2528&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 📊 Data Analyst interested in Business Intelligence.
-- 🐍 building and teaching Python.
--  👩‍🏫 Coding Educator passionate about simplifying programming.
+- 📊 Data Analyst interested in Business Intelligence and Data Visualization.
+- 🐍 Building practical Python projects and teaching programming.
+- 👩‍🏫 Coding Educator passionate about simplifying technical concepts.
 - 🎓 Pursuing M.Sc. in Computer Science.
-- 💡 Interested in practical projects and real-world problem solving.
-- 🚀 Always learning and exploring new technologies.
+- 💡 Interested in real-world projects and problem-solving.
+- 🚀 Always exploring new technologies and improving my skills.
+
+---
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, SQL, C, C++
+**Programming Languages**
+- Python
+- SQL
+- C
+- C++
 
-**Data Analytics:** Excel, Power BI, Power Query
+**Data Analytics & Business Intelligence**
+- Microsoft Excel
+- Power BI
+- Power Query
+- Data Visualization
+- Dashboard Development
 
-**Tools:** Git, GitHub, VS Code
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+- Microsoft Office
+
+---
 
 ## 👩‍🏫 Teaching Interests
 
-- Python Programming
+- Python Programming for Beginners
 - Programming Fundamentals
-- Problem Solving
-- SQL for Beginners
+- Problem Solving & Logical Thinking
+- SQL Fundamentals
 - Practical Coding Exercises
+- Programming Concepts Explained with Real-World Examples
+
+---
 
 ## 📂 Featured Projects
 
@@ -43,16 +66,23 @@
 - 🎓 EduAdmin Flutter
 - 🏠 HomeAssist Flutter
 
+Explore my repositories for more projects and learning resources.
+
+---
+
 ## 🎯 Current Goals
 
-- Build practical Python projects.
-- Create beginner-friendly coding resources.
+- Build practical Python applications.
+- Create beginner-friendly programming resources.
 - Develop impactful data analytics dashboards.
-- Improve my technical and teaching skills.
+- Strengthen my SQL and Python skills.
+- Explore Business Intelligence and Data Engineering.
+
+---
 
 ## 🤝 Connect With Me
 
-- GitHub: [MANA2528](https://github.com/MANA2528)
+- 💻 GitHub: [MANA2528](https://github.com/MANA2528)
 
 ---
 
